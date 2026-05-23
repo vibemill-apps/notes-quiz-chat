@@ -20,3 +20,4 @@ export const suggestedPrompts = [
   "Practice calculus derivatives",
 ];
 // idk
+// adjust
