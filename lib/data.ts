@@ -19,3 +19,4 @@ export const suggestedPrompts = [
   "Explain recursion like I'm 10",
   "Practice calculus derivatives",
 ];
+// idk
